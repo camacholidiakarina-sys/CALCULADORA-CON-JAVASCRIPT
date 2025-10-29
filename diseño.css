@@ -1,0 +1,27 @@
+/* -------------------------------------- */
+/* Estilos Específicos de la Calculadora Minimalista */
+/* -------------------------------------- */
+
+.calculator-body-minimal {
+    /* Ancho reducido para un aspecto de teléfono/calculadora compacta */
+    max-width: 280px; 
+}
+
+/* -------------------------------------- */
+/* Estilos de Botones */
+/* -------------------------------------- */
+
+.btn-minimal {
+    /* Altura fija para botones, haciéndolos casi cuadrados */
+    height: 55px; 
+    font-size: 1.1rem; 
+    font-weight: bold;
+    /* Redondeado ligero en BS5 */
+    border-radius: .25rem; 
+}
+
+/* Opcional: Estilo al pasar el ratón para los botones de números claros */
+.btn-light.shadow-sm:hover {
+    background-color: #127be4; /* Un gris muy claro al pasar el ratón */
+    transform: translateY(-1px);
+}
